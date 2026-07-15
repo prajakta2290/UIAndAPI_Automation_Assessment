@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+**/.vs/
+
+# Build results
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Test results
+TestResults/
+*.trx
+
+# User-specific Visual Studio files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache files
+*.vsidx
+*.dtbcache.v2
+
+# NuGet
+packages/
+*.nupkg
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
